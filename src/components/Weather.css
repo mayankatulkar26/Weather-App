@@ -1,0 +1,112 @@
+/* Background */
+body {
+  font-family: "Poppins", sans-serif;
+  background: url("/back.jpg") no-repeat center/cover  ;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Page title */
+h1 {
+  color: #ffffff;
+  margin-top: 30px;
+  text-shadow: 0px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+/* Weather card glass look */
+.nnn {
+  background: rgba(255, 225, 255, 0.15);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 25px 30px;
+  margin-top: 20px;
+  width: 320px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* City input glass look */
+input[type="text"] {
+  width: 250px;
+  padding: 12px 15px;
+  margin: 20px 0;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  /* Page title */
+h1 {
+  color: #fff;
+  margin-top: 30px;
+  text-shadow: 0px 0px 8px rgba(135, 206, 250, 0.8); /* light blue glow */
+}
+
+/* Weather card */
+.nnn {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 25px 30px;
+  margin-top: 20px;
+  width: 320px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* City Name */
+.nnn h2 {
+  font-size: 22px;
+  font-weight: 600;
+  text-shadow: 0px 0px 6px rgba(135, 206, 250, 0.9); /* soft blue glow */
+}
+
+/* Date */
+.nnn h3 {
+  font-size: 16px;
+  opacity: 0.85;
+  text-shadow: 0px 0px 4px rgba(135, 206, 250, 0.7);
+}
+
+/* Temperature */
+.nnn h1 {
+  font-size: 40px;
+  margin: 10px 0;
+  font-weight: bold;
+  text-shadow: 0px 0px 10px rgba(173, 216, 230, 1); /* stronger blue glow */
+}
+
+/* Condition text (e.g., Rainy, Sunny) */
+.nnn p {
+  margin: 5px 0;
+  font-size: 14px;
+  opacity: 0.95;
+  text-shadow: 0px 0px 5px rgba(135, 206, 250, 0.6);
+}
+
+}
+
+input[type="text"]::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+input[type="text"]:focus {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  transform: scale(1.05);
+}
